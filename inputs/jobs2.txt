@@ -1,0 +1,5 @@
+# jobs2.txt: All jobs arrive at time 0 + unsorted order
+P3 0 4
+P1 0 8
+P4 0 2
+P2 0 6

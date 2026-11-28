@@ -1,0 +1,11 @@
+# jobs3.txt: Workload with IDLE gaps & 10 jobs
+P1 0 3
+P2 1 2
+P3 8 4
+P4 9 2
+P5 10 5
+P6 22 3
+P7 23 1
+P8 24 4
+P9 25 2
+P10 26 3
