@@ -34,6 +34,12 @@ An operating system has to decide which process gets the CPU, for how long, and 
 
 It also covers idle time, context-switch counting, a context-switch cost option, and a starvation demo.
 
+## 🎬 Demo
+
+![Demo](docs/demo.gif)
+
+[Watch the full demo video](docs/demo.mp4) (61 seconds, no sound)
+
 ## 🧩 Architecture
 
 ```mermaid
