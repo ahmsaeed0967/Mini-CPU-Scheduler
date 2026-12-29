@@ -38,7 +38,7 @@ It also covers idle time, context-switch counting, a context-switch cost option,
 
 ![Demo](docs/demo.gif)
 
-[Watch the full demo video](docs/demo.mp4) (61 seconds, no sound)
+[Watch the full demo video](https://cdn.jsdelivr.net/gh/ahmsaeed0967/Mini-CPU-Scheduler@main/docs/demo.mp4) (61 seconds, no sound)
 
 ## 🧩 Architecture
 
